@@ -112,7 +112,7 @@ More coming — 30-credential program in progress.
 - [MLOps and responsible AI practices](https://coursera.org/verify/1O21HQ1JQ0YQ) — earned Nov 22, 2026
 - [Microsoft Generative AI Engineering Professional Certificate](https://coursera.org/verify/professional-cert/0H68XM9X1USI) — earned Nov 22, 2026
 
-## Google Cloud (Coursera) (13)
+## Google Cloud (Coursera) (14)
 - [Preparing for Google Cloud Certification: Cloud Data Engineer](https://coursera.org/verify/professional-cert/PA0MN05ASH07) — earned Nov 24, 2026
 - [Introduction to Generative AI](https://www.coursera.org/verify/RH9NZ1A4HNNI) — earned Nov 24, 2026
 - [Introduction to Large Language Models](https://www.coursera.org/verify/9NBV8J546ROB) — earned Nov 24, 2026
@@ -126,6 +126,7 @@ More coming — 30-credential program in progress.
 - [Responsible AI: Applying AI Principles with Google Cloud](https://www.coursera.org/verify/KG9I6YCHAQN3) — earned Nov 24, 2026
 - [Modernize Infrastructure and Applications with Google Cloud](https://www.coursera.org/verify/CGBFJSOV13FK) — earned Nov 24, 2026
 - [Digital Transformation Using AI/ML with Google Cloud](https://www.coursera.org/verify/specialization/9BZDG32CYSPN) — earned Nov 24, 2026
+- [Machine Learning Operations (MLOps): Getting Started](https://www.coursera.org/verify/04VN9ME3QI24) — earned Nov 29, 2026
 
 ## Google (Coursera) (22)
 - [Google Advanced Data Analytics](https://www.coursera.org/account/accomplishments/specialization/98UQEANFJQ82) — earned Nov 24, 2026
