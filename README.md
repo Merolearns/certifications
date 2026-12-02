@@ -112,8 +112,11 @@ More coming — 30-credential program in progress.
 - [MLOps and responsible AI practices](https://coursera.org/verify/1O21HQ1JQ0YQ) — earned Nov 22, 2026
 - [Microsoft Generative AI Engineering Professional Certificate](https://coursera.org/verify/professional-cert/0H68XM9X1USI) — earned Nov 22, 2026
 
-## Google Cloud (Coursera) (14)
+## Google Cloud (Coursera) (17)
 - [Preparing for Google Cloud Certification: Cloud Data Engineer](https://coursera.org/verify/professional-cert/PA0MN05ASH07) — earned Nov 24, 2026
+- [Build Streaming Data Pipelines on Google Cloud](https://www.coursera.org/account/accomplishments/verify/A7J3DCFGI7W6) — earned Nov 24, 2026
+- [Build Data Lakes and Data Warehouses on Google Cloud](https://www.coursera.org/account/accomplishments/verify/6IKEO1DRYW1C) — earned Nov 24, 2026
+- [Build a Certification Study Guide: PDE Exam Prep](https://www.coursera.org/account/accomplishments/verify/E8QR87FAL2DU) — earned Nov 24, 2026
 - [Introduction to Generative AI](https://www.coursera.org/verify/RH9NZ1A4HNNI) — earned Nov 24, 2026
 - [Introduction to Large Language Models](https://www.coursera.org/verify/9NBV8J546ROB) — earned Nov 24, 2026
 - [Introduction to Responsible AI](https://www.coursera.org/verify/XH87PLGDUCVQ) — earned Nov 24, 2026
@@ -128,7 +131,7 @@ More coming — 30-credential program in progress.
 - [Digital Transformation Using AI/ML with Google Cloud](https://www.coursera.org/verify/specialization/9BZDG32CYSPN) — earned Nov 24, 2026
 - [Machine Learning Operations (MLOps): Getting Started](https://www.coursera.org/verify/04VN9ME3QI24) — earned Nov 29, 2026
 
-## Google (Coursera) (22)
+## Google (Coursera) (23)
 - [Google Advanced Data Analytics](https://www.coursera.org/account/accomplishments/specialization/98UQEANFJQ82) — earned Nov 24, 2026
 - [Google Business Intelligence](https://www.coursera.org/verify/professional-cert/ES2253GQRMVC) — earned Nov 24, 2026
 - [Google Advanced Data Analytics Capstone](https://www.coursera.org/verify/MMDGIJARS84D) — earned Nov 24, 2026
@@ -140,6 +143,7 @@ More coming — 30-credential program in progress.
 - [The Power of Statistics](https://www.coursera.org/verify/KJ16WPT3UG3S) — earned Nov 24, 2026
 - [The Path to Insights: Data Models and Pipelines](https://www.coursera.org/verify/ESWHM1NM91KM) — earned Nov 24, 2026
 - [Decisions, Decisions](https://www.coursera.org/verify/75EKOVGCZS98) — earned Nov 24, 2026
+- [Accelerate Your Job Search with AI](https://www.coursera.org/account/accomplishments/verify/P02W5JLUA9PM) — earned Nov 2, 2026
 - [Google Prompting Essentials](https://coursera.org/verify/specialization/OUTHMN37IK3M) — earned Nov 24, 2026
 - [Gemini in Google Sheets](https://www.coursera.org/verify/B6X3F7B2H8GO) — earned Nov 24, 2026
 - [Gemini in Google Slides](https://www.coursera.org/verify/06HLCBYG6EW8) — earned Nov 24, 2026
