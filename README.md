@@ -66,13 +66,14 @@ Amr Mahmoud's earned certificates and badges – data science, AI/ML, and data e
 - [Secure and govern analytics data in Microsoft Fabric](https://learn.microsoft.com/en-us/training/paths/secure-govern-analytics-data/)
 - [Set up and configure an Azure Databricks environment](https://learn.microsoft.com/en-us/training/paths/azure-databricks-data-engineer-set-up-configure-environment/)
 
-## Amazon Web Services (6)
+## Amazon Web Services (7)
 - AWS Knowledge: Cloud Essentials (knowledge badge, assessment 96%)
 - AI Driven Development Lifecycle Foundations (knowledge badge, assessment 95%)
 - [Introduction to Generative AI - Art of the Possible](https://skillbuilder.aws/learn/ZEVZZ1D4AS/introduction-to-generative-ai--art-of-the-possible/Y7MTGJCW1U) — completed Nov 23, 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
 - [Introduction to Amazon Bedrock: Foundation Models and AI Applications](https://skillbuilder.aws/learn/2UE5PPMPPZ/introduction-to-amazon-bedrock-foundation-models-and-ai-applications/ZM384N67GB) — completed Nov 26, 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
 - [Introduction to Machine Learning: Art of the Possible](https://skillbuilder.aws/learn/W5U4ZWMGAH/introduction-to-machine-learning-art-of-the-possible/YSW8SJ3N3Q) — completed November 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
 - [Developing Machine Learning Solutions](https://skillbuilder.aws/learn/VSS1JQ8QWW/developing-machine-learning-solutions/HR1KN4V89V) — completed Dec 2, 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
+- [Amazon Bedrock Getting Started](https://skillbuilder.aws/learn/63KTRM86DQ/amazon-bedrock-getting-started/SC2Y3HMAUE) — completed Dec 3, 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
 
 ## HP LIFE (4)
 - [Strategic Planning in the AI Age](https://www.life-global.org/certificate/b7a9f19b-a11f-4a5c-87be-d57f3bc272a3) — earned Oct 21, 2026 (HP Foundation; managerial track certificate #1)
