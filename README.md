@@ -66,7 +66,7 @@ Amr Mahmoud's earned certificates and badges – data science, AI/ML, and data e
 - [Secure and govern analytics data in Microsoft Fabric](https://learn.microsoft.com/en-us/training/paths/secure-govern-analytics-data/)
 - [Set up and configure an Azure Databricks environment](https://learn.microsoft.com/en-us/training/paths/azure-databricks-data-engineer-set-up-configure-environment/)
 
-## Amazon Web Services (7)
+## Amazon Web Services (9)
 - AWS Knowledge: Cloud Essentials (knowledge badge, assessment 96%)
 - AI Driven Development Lifecycle Foundations (knowledge badge, assessment 95%)
 - [Introduction to Generative AI - Art of the Possible](https://skillbuilder.aws/learn/ZEVZZ1D4AS/introduction-to-generative-ai--art-of-the-possible/Y7MTGJCW1U) — completed Nov 23, 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
@@ -75,6 +75,7 @@ Amr Mahmoud's earned certificates and badges – data science, AI/ML, and data e
 - [Developing Machine Learning Solutions](https://skillbuilder.aws/learn/VSS1JQ8QWW/developing-machine-learning-solutions/HR1KN4V89V) — completed Dec 2, 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
 - [Amazon Bedrock Getting Started](https://skillbuilder.aws/learn/63KTRM86DQ/amazon-bedrock-getting-started/SC2Y3HMAUE) — completed Dec 3, 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
 - [Fundamentals of Prompt Engineering with Claude](https://skillbuilder.aws/learn/TU33983VQ7/fundamentals-of-prompt-engineering-with-claude/SB2G63EBUR) — completed Dec 5, 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
+- [Responsible Artificial Intelligence Practices](https://skillbuilder.aws/learn/1H631ZWCTP/responsible-artificial-intelligence-practices/BN51NEFJNG) — completed Dec 7, 2026; AWS Training & Certification Completion Certificate; no public verification URL (session PDF only)
 
 ## HP LIFE (4)
 - [Strategic Planning in the AI Age](https://www.life-global.org/certificate/b7a9f19b-a11f-4a5c-87be-d57f3bc272a3) — earned Oct 21, 2026 (HP Foundation; managerial track certificate #1)
